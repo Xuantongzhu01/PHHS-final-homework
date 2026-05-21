@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="420" viewBox="0 0 700 420">
+  <style>
+    .box { fill:#eff6ff; stroke:#2563eb; stroke-width:2; rx:14; ry:14; }
+    .text { font: 15px sans-serif; fill:#0f172a; }
+    .arrow { stroke:#1d4ed8; stroke-width:3; marker-end:url(#arrowhead); }
+  </style>
+  <defs>
+    <marker id="arrowhead" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="strokeWidth" markerWidth="8" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1d4ed8" />
+    </marker>
+  </defs>
+  <rect class="box" x="220" y="20" width="260" height="70" />
+  <text class="text" x="350" y="45" text-anchor="middle">读取 MNIST IDX</text>
+  <text class="text" x="350" y="65" text-anchor="middle">使用 DataInputStream</text>
+
+  <rect class="box" x="220" y="120" width="260" height="70" />
+  <text class="text" x="350" y="145" text-anchor="middle">构建像素图边</text>
+  <text class="text" x="350" y="165" text-anchor="middle">右/下邻居、权重差值</text>
+
+  <rect class="box" x="220" y="220" width="260" height="70" />
+  <text class="text" x="350" y="245" text-anchor="middle">按权重排序边</text>
+  <text class="text" x="350" y="265" text-anchor="middle">Kruskal 风格</text>
+
+  <rect class="box" x="220" y="320" width="260" height="70" />
+  <text class="text" x="350" y="345" text-anchor="middle">Union-Find 合并</text>
+  <text class="text" x="350" y="365" text-anchor="middle">阈值决定连接</text>
+
+  <line class="arrow" x1="350" y1="90" x2="350" y2="120" />
+  <line class="arrow" x1="350" y1="190" x2="350" y2="220" />
+  <line class="arrow" x1="350" y1="290" x2="350" y2="320" />
+
+  <rect class="box" x="20" y="170" width="150" height="90" />
+  <text class="text" x="95" y="200" text-anchor="middle">输入图像</text>
+  <text class="text" x="95" y="220" text-anchor="middle">28x28 原始像素</text>
+
+  <rect class="box" x="530" y="170" width="150" height="90" />
+  <text class="text" x="605" y="200" text-anchor="middle">输出结果</text>
+  <text class="text" x="605" y="220" text-anchor="middle">ASCII 分割图</text>
+
+  <line class="arrow" x1="170" y1="215" x2="220" y2="215" />
+  <line class="arrow" x1="480" y1="215" x2="530" y2="215" />
+</svg>

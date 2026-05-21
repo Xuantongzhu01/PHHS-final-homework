@@ -10,6 +10,8 @@ This Java project reads raw MNIST IDX image data, builds a pixel graph, performs
 - `src/main/java/mnist/segmenter/Main.java` - sample runner for the first image
 - `src/test/java/mnist/segmenter/SegmenterPerformanceTest.java` - runtime test for 10,000 images
 - `train-images-idx3-ubyte` - MNIST raw image file
+- `docs/sequence_diagram.svg` - class interaction sequence diagram
+- `docs/pipeline_flowchart.svg` - segmentation pipeline flowchart
 
 ## Build and Run
 
